@@ -1,0 +1,6 @@
+Word Trail picture clues
+Twemoji graphics by Twitter, Inc and other contributors
+https://github.com/jdecked/twemoji/tree/v17.0.3
+Licensed under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Adapted to 24x24 pixels, a shared palette and compressed blocks.
